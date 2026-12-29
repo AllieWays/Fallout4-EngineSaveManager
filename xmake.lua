@@ -1,5 +1,5 @@
 local commonlib_dir = os.getenv("COMMONLIBF4RD_DIR") or "../TimeScaleGuard/lib/commonlibf4rd"
-local dmui_api_dir = os.getenv("DMUI_API_DIR") or "../DearModdingUI-API/include"
+local dmui_api_dir = os.getenv("DMUI_API_DIR") or "../_refs/DearModdingUI-API/include"
 
 includes(commonlib_dir)
 
