@@ -1,0 +1,22 @@
+# Build & xmake caches
+.xmake/
+build/
+dist/
+.vs/
+*.sln
+*.vcxproj*
+*.user
+*.opensdf
+*.sdf
+*.VC.db
+
+# Runtime config / logs / temp
+*.log
+*.state.json
+*.fos
+*.fos.tmp
+*.f4se
+
+# OS / editor noise
+.DS_Store
+Thumbs.db

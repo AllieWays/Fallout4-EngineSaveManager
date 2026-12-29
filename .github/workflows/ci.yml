@@ -1,0 +1,42 @@
+name: CI
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Checkout commonlibf4rd-xmake
+        uses: actions/checkout@v4
+        with:
+          repository: AbbieDoobie/commonlibf4rd-xmake
+          ref: 5eb6c5ccae0b0653ec6acc025e19d99ee42f2a23
+          path: deps/commonlibf4rd
+          submodules: recursive
+
+      - name: Checkout DearModdingUI-API
+        uses: actions/checkout@v4
+        with:
+          repository: Dear-Modding-FO4/DearModdingUI-API
+          ref: acabd63
+          path: deps/DearModdingUI-API
+
+      - name: Setup xmake
+        uses: xmake-io/github-action-setup-xmake@v1
+        with:
+          xmake-version: latest
+
+      - name: Build EngineSaveManager.dll (Release x64)
+        shell: pwsh
+        env:
+          COMMONLIBF4RD_DIR: ${{ github.workspace }}/deps/commonlibf4rd
+          DMUI_API_DIR: ${{ github.workspace }}/deps/DearModdingUI-API/include
+        run: |
+          xmake f -m release -a x64 -y
+          xmake build -y
