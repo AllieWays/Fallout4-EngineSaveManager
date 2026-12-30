@@ -38,7 +38,7 @@ jobs:
         uses: actions/checkout@v4
         with:
           repository: Dear-Modding-FO4/DearModdingUI-API
-          ref: acabd63
+          ref: acabd633c9d3b9c774247c635b6fe2a22f9807ea
           path: deps/DearModdingUI-API
 
       - name: Setup xmake
