@@ -47,15 +47,15 @@ namespace
 	}
 }
 
-WIO_PLUGIN_VERSION("EngineSaveManager", "Allison Payne", 1, 2, 0);
+WIO_PLUGIN_VERSION("AllieWays_EngineSaveManager", "AllieWays", 1, 2, 0);
 
 F4SE_PLUGIN_LOAD(const F4SE::LoadInterface* a_f4se)
 {
-	if (!WIO::Init(a_f4se, "EngineSaveManager"sv)) {
+	if (!WIO::Init(a_f4se, "AllieWays_EngineSaveManager"sv)) {
 		return false;
 	}
 
-	REX::INFO("EngineSaveManager v1.2.0 loaded [main_tid={}]"sv, GetCurrentThreadId());
+	REX::INFO("AllieWays_EngineSaveManager v1.2.0 loaded [main_tid={}]"sv, GetCurrentThreadId());
 	ESM::SaveCoordinator::GetSingleton().RecordVanillaSaveGame();
 	ESM::SaveManager::GetSingleton().InstallMainThreadHook();
 

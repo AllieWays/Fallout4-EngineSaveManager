@@ -1,4 +1,11 @@
-# EngineSaveManager
+<div align="center">
+  <img src="docs/assets/banners/allieways-esm-banner-slim.jpg" alt="AllieWays - Engine Save Manager" width="100%" />
+</div>
+
+# AllieWays - Engine Save Manager
+
+[![AllieWays](https://img.shields.io/badge/AllieWays-Modding%20Studio-7C5CFF)](https://github.com/AllieWays)
+[![Release](https://img.shields.io/github/v/release/AllieWays/Fallout4-EngineSaveManager)](https://github.com/AllieWays/Fallout4-EngineSaveManager/releases)
 
 Native F4SE rotating save manager for **Fallout 4** (`1.11.240.0` AE) — **no ESP, no Papyrus scripts, works in Survival Mode**, with live in-game control via **DearModdingUI** and a zero-offset runtime compatibility bridge for **Faster Saves** (`FastSavingFallout.dll`) + **Faster Papyrus** (`OpenPapyrusF4.dll`).
 
@@ -50,6 +57,18 @@ xmake build -y
 - DearModdingUI (for the in-game settings page, telemetry row, and hotkey binding)
 - Optional: `FastSavingFallout.dll` (Faster Saves) and/or `OpenPapyrusF4.dll` (Faster Papyrus)
 
+## Recommended Mods
+- **DearModdingUI** — Required for the live in-game settings page, telemetry readout, and hotkey binding.
+- **Faster Saves (`FastSavingFallout.dll`)** & **Faster Papyrus (`OpenPapyrusF4.dll`)** — Optional; `SaveCoordinator` automatically bridges both for fast, deadlock-free saves.
+
+## Credits & Inspiration
+- **[AbbieDoobie / commonlibf4rd-xmake](https://github.com/AbbieDoobie/commonlibf4rd-xmake)** & **CommonLibF4RD** — F4SE plugin foundation.
+- **[Dear-Modding-FO4 / DearModdingUI-API](https://github.com/Dear-Modding-FO4/DearModdingUI-API)** — Clean in-game settings and live telemetry UI.
+- **[glaze](https://github.com/stephenberry/glaze)** — Fast header-only JSON/config serialization.
+
+## AI Usage Disclosure
+Directed, tested, and verified in-game by Allison Payne (**AllieWays**) with AI coding assistance and AI-generated brand/media assets. All code is open-source under MIT and built directly from public source via GitHub Actions.
+
 ## License
 
-[MIT](LICENSE) — © 2026 Allison Payne
+[MIT](LICENSE) — © 2026 Allison Payne (AllieWays)
